@@ -5,6 +5,8 @@ const config: Config = {
   testEnvironment: 'node',
   roots: ['<rootDir>/tests'],
   testMatch: ['**/*.spec.ts', '**/*.test.ts'],
+  globalSetup: '<rootDir>/tests/jest-run-temp.ts',
+  globalTeardown: '<rootDir>/tests/jest-run-temp-teardown.ts',
   testPathIgnorePatterns: ['/node_modules/'],
   collectCoverageFrom: ['src/**/*.ts', '!src/**/*.d.ts'],
   coverageDirectory: 'coverage',
